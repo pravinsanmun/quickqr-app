@@ -37,11 +37,8 @@ function HomePage({ onGenerate }) {
     setLoading(true);
 
     try {
-      // Get API URL from environment variable or use localhost for development
-      const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000';
-      
       // Call backend API to generate QR code
-      const response = await fetch(`${API_URL}/generate`, {
+      const response = await fetch('https://quickqr-backend.vercel.app/generate', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
