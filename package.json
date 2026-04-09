@@ -1,0 +1,12 @@
+{
+  "name": "quickqr",
+  "version": "1.0.0",
+  "description": "Simple URL to QR Code Generator - Full Stack SaaS Application",
+  "keywords": ["qr", "generator", "saas", "react", "nodejs"],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/quickqr-app.git"
+  }
+}
